@@ -356,6 +356,7 @@ Before production:
 
 ## References
 
+- [IEEE Xplore – Document 11779509](https://ieeexplore.ieee.org/abstract/document/11779509)
 - OpenAI Agents SDK JS: https://openai.github.io/openai-agents-js/
 - RealtimeSession: https://openai.github.io/openai-agents-js/openai/agents-realtime/classes/realtimesession/
 - MCP guide: https://openai.github.io/openai-agents-js/guides/mcp/
