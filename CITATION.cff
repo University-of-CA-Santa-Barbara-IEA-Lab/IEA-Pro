@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use Voice Canvas in your research, please cite the IEA-PRO conference paper below."
+type: software
+title: "Voice Canvas — Realtime Voice + Shared Generative UI"
+authors:
+  - family-names: Kim
+    given-names: Seoyeon
+    affiliation: "University of California, Santa Barbara"
+
+preferred-citation:
+  type: conference-paper
+  title: "IEA-PRO: From Analytics to Interactive Analytic Stories"
+  authors:
+    - family-names: Kim
+      given-names: Seoyeon
+    - family-names: Wang
+      given-names: Li-C.
+  collection-title: "2026 IEEE International Test Conference (ITC)"
+  publisher:
+    name: IEEE
+  year: 2026
+  month: 10
+  start: 389
+  end: 396
+  doi: "10.1109/ITC64303.2026.00053"
+  url: "https://ieeexplore.ieee.org/abstract/document/11779509"
