@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_4.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "04a-fablot-mix.plotly.json",
+      "role": "chart",
+      "span": 6
+    },
+    {
+      "file": "04b-yield-by-fablot-size.plotly.json",
+      "role": "chart",
+      "span": 6
+    }
+  ]
+}

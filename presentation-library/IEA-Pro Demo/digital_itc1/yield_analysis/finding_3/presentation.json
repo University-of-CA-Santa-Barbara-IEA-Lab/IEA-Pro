@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_3.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "03-test-program-check.plotly.json",
+      "role": "chart",
+      "span": 12
+    }
+  ]
+}

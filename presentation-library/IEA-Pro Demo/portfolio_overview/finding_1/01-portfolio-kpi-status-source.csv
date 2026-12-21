@@ -1,0 +1,21 @@
+project,segment,yield_wafer,yield_ft,yield_slt,tt_wafer,tt_ft,tt_slt,attention,watch_item
+Digital ITC1,Digital,Meets KPI,Watch: Yield degrade,Meets KPI,Meets KPI,Investigate: Cell anomaly,Meets KPI,Watch,Final Test yield and test time
+Digital D2,Digital,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Digital D3,Digital,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Digital D4,Digital,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog ITC2,Analog,Watch: High variation,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Watch,Wafer Sort variation and PCM correlation
+Analog A2,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A3,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A4,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A5,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A6,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A7,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A8,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A9,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Analog A10,Analog,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Automotive ITC3,Automotive,Meets KPI,Meets KPI,Watch: RMA signature,Meets KPI,Meets KPI,Meets KPI,Watch,RMA signature
+Automotive M2,Automotive,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Automotive M3,Automotive,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Automotive M4,Automotive,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Automotive M5,Automotive,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,
+Automotive M6,Automotive,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,Meets KPI,On target,

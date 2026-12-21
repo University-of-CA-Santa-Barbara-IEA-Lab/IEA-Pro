@@ -1,0 +1,124 @@
+{
+  "data": [
+    {
+      "type": "box",
+      "name": "Week 40",
+      "y": [
+        95.4,
+        96.1,
+        96.4,
+        96.6,
+        96.8,
+        97,
+        97.2
+      ],
+      "boxpoints": "all",
+      "jitter": 0.25,
+      "marker": {
+        "color": "#2563eb"
+      },
+      "fillcolor": "#93c5fd",
+      "hovertemplate": "%{y:.1f}%<extra>Week 40 fablot</extra>"
+    },
+    {
+      "type": "box",
+      "name": "Week 41",
+      "y": [
+        93.9,
+        94.6,
+        95,
+        95.2,
+        95.6,
+        96.1,
+        96.7
+      ],
+      "boxpoints": "all",
+      "jitter": 0.25,
+      "marker": {
+        "color": "#f97316"
+      },
+      "fillcolor": "#fed7aa",
+      "hovertemplate": "%{y:.1f}%<extra>Week 41 fablot</extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 40,
+      "t": 92,
+      "b": 72
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "Digital ITC1 Final Test yield<br><sup>Aggregate yield declined but remained above the 95% KPI</sup>"
+    },
+    "yaxis": {
+      "title": "Fablot yield (%)",
+      "range": [
+        92.5,
+        98
+      ],
+      "ticksuffix": "%"
+    },
+    "shapes": [
+      {
+        "type": "line",
+        "x0": -0.5,
+        "x1": 1.5,
+        "y0": 95,
+        "y1": 95,
+        "line": {
+          "color": "#dc2626",
+          "dash": "dash",
+          "width": 2
+        }
+      }
+    ],
+    "annotations": [
+      {
+        "x": 0,
+        "y": 97.7,
+        "text": "Aggregate 96.5%",
+        "showarrow": false,
+        "font": {
+          "color": "#1e3a8a"
+        }
+      },
+      {
+        "x": 1,
+        "y": 97.7,
+        "text": "Aggregate 95.3%",
+        "showarrow": false,
+        "font": {
+          "color": "#f97316"
+        }
+      },
+      {
+        "x": 1.45,
+        "y": 95.08,
+        "text": "KPI 95%",
+        "showarrow": false,
+        "xanchor": "right",
+        "yanchor": "bottom",
+        "font": {
+          "color": "#dc2626"
+        }
+      }
+    ],
+    "showlegend": false,
+    "meta": {
+      "source_file": "02-weekly-yield-source.csv",
+      "source_table": "02-weekly-yield-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

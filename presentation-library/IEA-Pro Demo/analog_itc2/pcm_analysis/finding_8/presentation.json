@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_8.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "08-wafer-yield-variation.plotly.json",
+      "role": "chart",
+      "span": 12
+    }
+  ]
+}

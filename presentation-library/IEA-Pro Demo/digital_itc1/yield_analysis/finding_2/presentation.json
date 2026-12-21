@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_2.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "02-weekly-yield.plotly.json",
+      "role": "chart",
+      "span": 12
+    }
+  ]
+}

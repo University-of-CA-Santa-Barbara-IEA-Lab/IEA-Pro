@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_9.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "09a-pcm-loff-1234-correlation.plotly.json",
+      "role": "chart",
+      "span": 6
+    },
+    {
+      "file": "09b-pcm-loff-567-correlation.plotly.json",
+      "role": "chart",
+      "span": 6
+    }
+  ]
+}

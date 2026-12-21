@@ -1,0 +1,652 @@
+{
+  "data": [
+    {
+      "type": "heatmap",
+      "x": [
+        "Yield Wafer",
+        "Yield FT",
+        "Yield SLT",
+        "Test Time Wafer",
+        "Test Time FT",
+        "Test Time SLT"
+      ],
+      "y": [
+        "Digital ITC1",
+        "Digital D2",
+        "Digital D3",
+        "Digital D4",
+        "Analog ITC2",
+        "Analog A2",
+        "Analog A3",
+        "Analog A4",
+        "Analog A5",
+        "Analog A6",
+        "Analog A7",
+        "Analog A8",
+        "Analog A9",
+        "Analog A10",
+        "Automotive ITC3",
+        "Automotive M2",
+        "Automotive M3",
+        "Automotive M4",
+        "Automotive M5",
+        "Automotive M6"
+      ],
+      "z": [
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "zmin": 0,
+      "zmax": 2,
+      "xgap": 2,
+      "ygap": 2,
+      "colorscale": [
+        [
+          0,
+          "#bbf7d0"
+        ],
+        [
+          0.24,
+          "#bbf7d0"
+        ],
+        [
+          0.25,
+          "#f59e0b"
+        ],
+        [
+          0.74,
+          "#f59e0b"
+        ],
+        [
+          0.75,
+          "#dc2626"
+        ],
+        [
+          1,
+          "#dc2626"
+        ]
+      ],
+      "showscale": true,
+      "colorbar": {
+        "title": {
+          "text": "Status",
+          "font": {
+            "size": 16
+          }
+        },
+        "tickvals": [
+          0,
+          1,
+          2
+        ],
+        "ticktext": [
+          "Meets KPI",
+          "Watch",
+          "Investigate"
+        ],
+        "thickness": 18,
+        "len": 0.58,
+        "tickfont": {
+          "size": 16
+        }
+      },
+      "text": [
+        [
+          "✓",
+          "Yield degrade",
+          "✓",
+          "✓",
+          "Cell anomaly",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "High variation",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "RMA signature",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ]
+      ],
+      "texttemplate": "%{text}",
+      "textfont": {
+        "color": "#0f172a",
+        "size": 18
+      },
+      "customdata": [
+        [
+          "Meets KPI",
+          "Watch: Yield degrade",
+          "Meets KPI",
+          "Meets KPI",
+          "Investigate: Cell anomaly",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Watch: High variation",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Watch: RMA signature",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ],
+        [
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI",
+          "Meets KPI"
+        ]
+      ],
+      "hovertemplate": "%{y}<br>%{x}: %{customdata}<extra></extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#000000",
+    "margin": {
+      "l": 150,
+      "r": 150,
+      "t": 130,
+      "b": 95
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "20-project KPI status this week",
+      "font": {
+        "size": 28
+      }
+    },
+    "xaxis": {
+      "domain": [0.08, 1],
+      "side": "top",
+      "tickangle": 0,
+      "tickfont": {
+        "size": 20
+      }
+    },
+    "yaxis": {
+      "autorange": "reversed",
+      "automargin": true,
+      "showticklabels": false,
+      "tickfont": {
+        "size": 20
+      }
+    },
+    "annotations": [
+      {"x": 0.075, "y": "Digital ITC1", "xref": "paper", "yref": "y", "text": "<b><i>Digital ITC1</i></b>", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#2563eb"}},
+      {"x": 0.075, "y": "Digital D2", "xref": "paper", "yref": "y", "text": "Digital D2", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#2563eb"}},
+      {"x": 0.075, "y": "Digital D3", "xref": "paper", "yref": "y", "text": "Digital D3", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#2563eb"}},
+      {"x": 0.075, "y": "Digital D4", "xref": "paper", "yref": "y", "text": "Digital D4", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#2563eb"}},
+      {"x": 0.075, "y": "Analog ITC2", "xref": "paper", "yref": "y", "text": "<b><i>Analog ITC2</i></b>", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A2", "xref": "paper", "yref": "y", "text": "Analog A2", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A3", "xref": "paper", "yref": "y", "text": "Analog A3", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A4", "xref": "paper", "yref": "y", "text": "Analog A4", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A5", "xref": "paper", "yref": "y", "text": "Analog A5", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A6", "xref": "paper", "yref": "y", "text": "Analog A6", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A7", "xref": "paper", "yref": "y", "text": "Analog A7", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A8", "xref": "paper", "yref": "y", "text": "Analog A8", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A9", "xref": "paper", "yref": "y", "text": "Analog A9", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Analog A10", "xref": "paper", "yref": "y", "text": "Analog A10", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#7c3aed"}},
+      {"x": 0.075, "y": "Automotive ITC3", "xref": "paper", "yref": "y", "text": "<b><i>Automotive ITC3</i></b>", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#0f766e"}},
+      {"x": 0.075, "y": "Automotive M2", "xref": "paper", "yref": "y", "text": "Automotive M2", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#0f766e"}},
+      {"x": 0.075, "y": "Automotive M3", "xref": "paper", "yref": "y", "text": "Automotive M3", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#0f766e"}},
+      {"x": 0.075, "y": "Automotive M4", "xref": "paper", "yref": "y", "text": "Automotive M4", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#0f766e"}},
+      {"x": 0.075, "y": "Automotive M5", "xref": "paper", "yref": "y", "text": "Automotive M5", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#0f766e"}},
+      {"x": 0.075, "y": "Automotive M6", "xref": "paper", "yref": "y", "text": "Automotive M6", "showarrow": false, "xanchor": "right", "font": {"size": 20, "color": "#0f766e"}},
+      {"x": 0.5, "y": -0.08, "xref": "paper", "yref": "paper", "text": "Green = meets KPI; orange = watch; red = investigate · Project text: blue = Digital, purple = Analog, teal = Automotive", "showarrow": false, "xanchor": "center", "yanchor": "top", "font": {"size": 16, "color": "#475569"}}
+    ],
+    "height": 1200,
+    "meta": {
+      "source_file": "01-portfolio-kpi-status-source.csv",
+      "source_table": "01-portfolio-kpi-status-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

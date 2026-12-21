@@ -1,0 +1,112 @@
+{
+  "data": [
+    {
+      "type": "box",
+      "name": "Week 40",
+      "y": [
+        93.5,
+        93.8,
+        94,
+        94.1,
+        94.2,
+        94.3,
+        94.4,
+        94.5,
+        94.7,
+        94.9
+      ],
+      "boxpoints": "all",
+      "jitter": 0.25,
+      "marker": {
+        "color": "#2563eb"
+      },
+      "fillcolor": "#93c5fd",
+      "hovertemplate": "%{y:.1f}%<extra>Week 40 wafer</extra>"
+    },
+    {
+      "type": "box",
+      "name": "Week 41",
+      "y": [
+        89.4,
+        90.2,
+        91.1,
+        92.3,
+        93.6,
+        94.1,
+        95,
+        96.2,
+        97.1,
+        98
+      ],
+      "boxpoints": "all",
+      "jitter": 0.25,
+      "marker": {
+        "color": "#7c3aed"
+      },
+      "fillcolor": "#c4b5fd",
+      "hovertemplate": "%{y:.1f}%<extra>Week 41 wafer</extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 40,
+      "t": 92,
+      "b": 72
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "Analog ITC2 wafer yield variation<br><sup>Average remains above KPI, but Week 41 dispersion is materially wider</sup>"
+    },
+    "yaxis": {
+      "title": "Wafer yield (%)",
+      "range": [
+        87.5,
+        99
+      ],
+      "ticksuffix": "%"
+    },
+    "shapes": [
+      {
+        "type": "line",
+        "x0": -0.5,
+        "x1": 1.5,
+        "y0": 90,
+        "y1": 90,
+        "line": {
+          "color": "#dc2626",
+          "dash": "dash",
+          "width": 2
+        }
+      }
+    ],
+    "annotations": [
+      {
+        "x": 1.45,
+        "y": 90.1,
+        "text": "KPI 90%",
+        "showarrow": false,
+        "xanchor": "right",
+        "yanchor": "bottom",
+        "font": {
+          "color": "#dc2626"
+        }
+      }
+    ],
+    "showlegend": false,
+    "meta": {
+      "source_file": "08-wafer-yield-variation-source.csv",
+      "source_table": "08-wafer-yield-variation-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

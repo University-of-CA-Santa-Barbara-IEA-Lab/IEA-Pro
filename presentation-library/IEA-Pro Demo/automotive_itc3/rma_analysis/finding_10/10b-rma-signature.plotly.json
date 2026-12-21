@@ -1,0 +1,59 @@
+{
+  "data": [
+    {
+      "type": "pie",
+      "labels": [
+        "AI core cluster",
+        "Other signatures"
+      ],
+      "values": [
+        30,
+        13
+      ],
+      "hole": 0.58,
+      "marker": {
+        "colors": [
+          "#dc2626",
+          "#cbd5e1"
+        ]
+      },
+      "textinfo": "label+percent",
+      "hovertemplate": "%{label}: %{value} RMAs (%{percent})<extra></extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 40,
+      "t": 92,
+      "b": 72
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "RMA failure signature<br><sup>30 of 43 RMAs relate to the AI core cluster</sup>"
+    },
+    "annotations": [
+      {
+        "x": 0.5,
+        "y": 0.5,
+        "text": "43 RMAs<br><b>4 weeks</b>",
+        "showarrow": false
+      }
+    ],
+    "showlegend": false,
+    "meta": {
+      "source_file": "10b-rma-signature-source.csv",
+      "source_table": "10b-rma-signature-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

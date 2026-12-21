@@ -1,0 +1,140 @@
+{
+  "data": [
+    {
+      "type": "bar",
+      "name": "Week 40 yield",
+      "x": [
+        "TP1",
+        "TP2",
+        "TP3"
+      ],
+      "y": [
+        96.7,
+        96.4,
+        92.5
+      ],
+      "marker": {
+        "color": "#2563eb"
+      },
+      "hovertemplate": "%{x}: %{y:.1f}%<extra>Week 40 yield</extra>"
+    },
+    {
+      "type": "bar",
+      "name": "Week 41 yield",
+      "x": [
+        "TP1",
+        "TP2",
+        "TP3"
+      ],
+      "y": [
+        95.5,
+        95.4,
+        91.4
+      ],
+      "marker": {
+        "color": "#f97316"
+      },
+      "hovertemplate": "%{x}: %{y:.1f}%<extra>Week 41 yield</extra>"
+    },
+    {
+      "type": "scatter",
+      "mode": "lines+markers",
+      "name": "Week 40 volume",
+      "x": [
+        "TP1",
+        "TP2",
+        "TP3"
+      ],
+      "y": [
+        580000,
+        419500,
+        500
+      ],
+      "yaxis": "y2",
+      "line": {
+        "color": "#1e3a8a",
+        "width": 2
+      },
+      "marker": {
+        "size": 9
+      },
+      "hovertemplate": "%{x}: %{y:,.0f} units<extra>Week 40 volume</extra>"
+    },
+    {
+      "type": "scatter",
+      "mode": "lines+markers",
+      "name": "Week 41 volume",
+      "x": [
+        "TP1",
+        "TP2",
+        "TP3"
+      ],
+      "y": [
+        575000,
+        424500,
+        500
+      ],
+      "yaxis": "y2",
+      "line": {
+        "color": "#dc2626",
+        "width": 2,
+        "dash": "dash"
+      },
+      "marker": {
+        "size": 9
+      },
+      "hovertemplate": "%{x}: %{y:,.0f} units<extra>Week 41 volume</extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 92,
+      "t": 100,
+      "b": 115
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "Test-program yield and volume<br><sup>Production mix is stable; experimental TP3 has negligible volume</sup>"
+    },
+    "barmode": "group",
+    "xaxis": {
+      "title": "Test program"
+    },
+    "yaxis": {
+      "title": "Yield (%)",
+      "range": [
+        88,
+        100
+      ],
+      "ticksuffix": "%"
+    },
+    "yaxis2": {
+      "title": "Volume (units)",
+      "overlaying": "y",
+      "side": "right",
+      "rangemode": "tozero",
+      "tickformat": "~s"
+    },
+    "legend": {
+      "orientation": "h",
+      "x": 0.5,
+      "xanchor": "center",
+      "y": -0.18
+    },
+    "meta": {
+      "source_file": "03-test-program-check-source.csv",
+      "source_table": "03-test-program-check-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

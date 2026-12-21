@@ -1,0 +1,259 @@
+{
+  "data": [
+    {
+      "type": "heatmap",
+      "x": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "y": [
+        "Cell A",
+        "Cell B",
+        "Cell C",
+        "Cell D",
+        "Cell E",
+        "Cell F",
+        "Cell G",
+        "Cell H",
+        "Cell I",
+        "Cell J",
+        "Cell K",
+        "Cell L",
+        "Cell M",
+        "Cell N",
+        "Cell O",
+        "Cell P",
+        "Cell Q",
+        "Cell R",
+        "Cell S",
+        "Cell T"
+      ],
+      "z": [
+        [
+          8,
+          13,
+          18,
+          12,
+          17,
+          11,
+          16
+        ],
+        [
+          11,
+          16,
+          10,
+          15,
+          9,
+          14,
+          8
+        ],
+        [
+          28,
+          31,
+          35,
+          33,
+          30,
+          24,
+          22
+        ],
+        [
+          17,
+          11,
+          16,
+          10,
+          15,
+          9,
+          14
+        ],
+        [
+          9,
+          14,
+          8,
+          13,
+          18,
+          12,
+          17
+        ],
+        [
+          12,
+          17,
+          11,
+          16,
+          10,
+          15,
+          9
+        ],
+        [
+          15,
+          9,
+          14,
+          8,
+          13,
+          18,
+          12
+        ],
+        [
+          18,
+          12,
+          17,
+          11,
+          16,
+          10,
+          15
+        ],
+        [
+          10,
+          15,
+          9,
+          14,
+          8,
+          13,
+          18
+        ],
+        [
+          13,
+          18,
+          12,
+          17,
+          11,
+          16,
+          10
+        ],
+        [
+          16,
+          10,
+          15,
+          9,
+          14,
+          8,
+          13
+        ],
+        [
+          8,
+          13,
+          18,
+          12,
+          17,
+          11,
+          16
+        ],
+        [
+          11,
+          16,
+          10,
+          15,
+          9,
+          14,
+          8
+        ],
+        [
+          14,
+          8,
+          13,
+          18,
+          12,
+          17,
+          11
+        ],
+        [
+          17,
+          11,
+          16,
+          10,
+          15,
+          9,
+          14
+        ],
+        [
+          9,
+          14,
+          8,
+          13,
+          18,
+          12,
+          17
+        ],
+        [
+          12,
+          17,
+          11,
+          16,
+          10,
+          15,
+          9
+        ],
+        [
+          15,
+          9,
+          14,
+          8,
+          13,
+          18,
+          12
+        ],
+        [
+          18,
+          12,
+          17,
+          11,
+          16,
+          10,
+          15
+        ],
+        [
+          10,
+          15,
+          9,
+          14,
+          8,
+          13,
+          18
+        ]
+      ],
+      "colorscale": "Blues",
+      "colorbar": {
+        "title": "Sessions"
+      },
+      "hovertemplate": "%{y}, %{x}: %{z} sessions<extra></extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 100,
+      "r": 90,
+      "t": 100,
+      "b": 70
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "Week 40 test-cell utilization<br><sup>Cell C carried the heaviest session load</sup>"
+    },
+    "xaxis": {
+      "title": "Day"
+    },
+    "yaxis": {
+      "title": "Test cell",
+      "autorange": "reversed"
+    },
+    "height": 650,
+    "meta": {
+      "source_file": "07a-week40-cell-utilization-source.csv",
+      "source_table": "07a-week40-cell-utilization-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

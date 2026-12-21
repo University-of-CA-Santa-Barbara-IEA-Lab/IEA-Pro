@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_1.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "01-portfolio-kpi-status.plotly.json",
+      "role": "chart",
+      "span": 12
+    }
+  ]
+}

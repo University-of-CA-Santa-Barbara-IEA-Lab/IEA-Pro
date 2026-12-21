@@ -1,0 +1,90 @@
+{
+  "data": [
+    {
+      "type": "bar",
+      "name": "Week 40",
+      "x": [
+        "Low-volume",
+        "Standard-volume"
+      ],
+      "y": [
+        88.5,
+        97.2
+      ],
+      "marker": {
+        "color": "#2563eb"
+      },
+      "text": [
+        "88.5%",
+        "97.2%"
+      ],
+      "textposition": "outside",
+      "hovertemplate": "%{x}: %{y:.2f}%<extra>Week 40</extra>"
+    },
+    {
+      "type": "bar",
+      "name": "Week 41",
+      "x": [
+        "Low-volume",
+        "Standard-volume"
+      ],
+      "y": [
+        88.7,
+        96.46
+      ],
+      "marker": {
+        "color": "#f97316"
+      },
+      "text": [
+        "88.7%",
+        "96.5%"
+      ],
+      "textposition": "outside",
+      "hovertemplate": "%{x}: %{y:.2f}%<extra>Week 41</extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 40,
+      "t": 92,
+      "b": 72
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "Yield by fablot size<br><sup>Low-volume lots trail by about 8 points</sup>"
+    },
+    "barmode": "group",
+    "xaxis": {
+      "title": "Fablot group"
+    },
+    "yaxis": {
+      "title": "Yield (%)",
+      "range": [
+        84,
+        100
+      ],
+      "ticksuffix": "%"
+    },
+    "legend": {
+      "orientation": "h",
+      "x": 0.5,
+      "xanchor": "center",
+      "y": -0.18
+    },
+    "meta": {
+      "source_file": "04b-yield-by-fablot-size-source.csv",
+      "source_table": "04b-yield-by-fablot-size-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

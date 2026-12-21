@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "project": "IEA-Pro Demo",
+  "nodes": [
+    {
+      "id": "portfolio_status",
+      "path": "portfolio_overview/finding_1",
+      "kind": "finding",
+      "topic": "portfolio_kpi_status",
+      "story_group": "iea_portfolio_overview",
+      "story_order": 1
+    },
+    {
+      "id": "portfolio_watch_items",
+      "path": "portfolio_overview/finding_2",
+      "kind": "finding",
+      "topic": "weekly_watch_items",
+      "story_group": "iea_portfolio_overview",
+      "story_order": 2
+    },
+    {
+      "id": "itc1_yield_status",
+      "path": "digital_itc1/yield_analysis/finding_2",
+      "kind": "finding",
+      "topic": "yield_trend",
+      "story_group": "iea_itc1_yield",
+      "story_order": 1
+    },
+    {
+      "id": "itc1_program_check",
+      "path": "digital_itc1/yield_analysis/finding_3",
+      "kind": "finding",
+      "topic": "test_program_mix",
+      "story_group": "iea_itc1_yield",
+      "story_order": 2
+    },
+    {
+      "id": "itc1_fablot_mix",
+      "path": "digital_itc1/yield_analysis/finding_4",
+      "kind": "finding",
+      "topic": "fablot_mix_and_yield",
+      "story_group": "iea_itc1_yield",
+      "story_order": 3
+    },
+    {
+      "id": "itc1_test_time_status",
+      "path": "digital_itc1/test_time_analysis/finding_5",
+      "kind": "finding",
+      "topic": "test_time_trend",
+      "story_group": "iea_itc1_test_time",
+      "story_order": 1
+    },
+    {
+      "id": "itc1_cell_c",
+      "path": "digital_itc1/test_time_analysis/finding_6",
+      "kind": "finding",
+      "topic": "test_cell_anomaly",
+      "story_group": "iea_itc1_test_time",
+      "story_order": 2
+    },
+    {
+      "id": "itc1_cell_sessions",
+      "path": "digital_itc1/test_time_analysis/finding_7",
+      "kind": "finding",
+      "topic": "test_cell_sessions",
+      "story_group": "iea_itc1_test_time",
+      "story_order": 3
+    },
+    {
+      "id": "itc2_variation",
+      "path": "analog_itc2/pcm_analysis/finding_8",
+      "kind": "finding",
+      "topic": "wafer_yield_variation",
+      "story_group": "iea_itc2_pcm",
+      "story_order": 1
+    },
+    {
+      "id": "itc2_pcm",
+      "path": "analog_itc2/pcm_analysis/finding_9",
+      "kind": "finding",
+      "topic": "pcm_correlation",
+      "story_group": "iea_itc2_pcm",
+      "story_order": 2
+    },
+    {
+      "id": "itc3_rma_signature",
+      "path": "automotive_itc3/rma_analysis/finding_10",
+      "kind": "finding",
+      "topic": "rma_signature",
+      "story_group": "iea_itc3_rma",
+      "story_order": 1
+    },
+    {
+      "id": "itc3_wafer_pattern",
+      "path": "automotive_itc3/rma_analysis/finding_11",
+      "kind": "finding",
+      "topic": "wafer_density_pattern",
+      "story_group": "iea_itc3_rma",
+      "story_order": 2
+    },
+    {
+      "id": "recommended_actions",
+      "path": "recommended_actions.md",
+      "kind": "action",
+      "story_group": "iea_actions",
+      "story_order": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "portfolio_status",
+      "to": "portfolio_watch_items",
+      "relation": "complicates",
+      "reason": "Portfolio KPIs are largely on target, but three projects have leading indicators that warrant review."
+    },
+    {
+      "from": "portfolio_watch_items",
+      "to": "itc1_yield_status",
+      "relation": "introduces",
+      "reason": "ITC1 is the Digital project with a Final Test yield watch item."
+    },
+    {
+      "from": "itc1_program_check",
+      "to": "itc1_yield_status",
+      "relation": "rules_out",
+      "reason": "Stable production-program mix does not explain the aggregate yield decline."
+    },
+    {
+      "from": "itc1_fablot_mix",
+      "to": "itc1_yield_status",
+      "relation": "explains",
+      "reason": "A larger low-volume fablot share is sufficient to explain the lower aggregate yield."
+    },
+    {
+      "from": "itc1_cell_c",
+      "to": "itc1_test_time_status",
+      "relation": "explains",
+      "reason": "One localized cell anomaly sits beneath a stable fleet average."
+    },
+    {
+      "from": "itc1_cell_sessions",
+      "to": "itc1_cell_c",
+      "relation": "supports",
+      "reason": "High prior utilization and later session-level losses focus review on Cell C."
+    },
+    {
+      "from": "itc2_pcm",
+      "to": "itc2_variation",
+      "relation": "correlates_with",
+      "reason": "Two PCM values track the wider wafer yield distribution."
+    },
+    {
+      "from": "itc3_wafer_pattern",
+      "to": "itc3_rma_signature",
+      "relation": "supports",
+      "reason": "The wafer map supplies a spatial pattern consistent across implicated fablots."
+    },
+    {
+      "from": "itc1_fablot_mix",
+      "to": "recommended_actions",
+      "relation": "motivates",
+      "reason": "The low-volume fablot mix should be monitored."
+    },
+    {
+      "from": "itc1_cell_sessions",
+      "to": "recommended_actions",
+      "relation": "motivates",
+      "reason": "Cell C warrants equipment review."
+    },
+    {
+      "from": "itc2_pcm",
+      "to": "recommended_actions",
+      "relation": "motivates",
+      "reason": "The PCM relationships require engineering confirmation."
+    },
+    {
+      "from": "itc3_wafer_pattern",
+      "to": "recommended_actions",
+      "relation": "motivates",
+      "reason": "The shared signature and spatial pattern warrant failure-mechanism analysis."
+    }
+  ]
+}

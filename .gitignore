@@ -1,0 +1,41 @@
+.env
+backend/.env
+backend/.venv/
+backend/data/*.db
+backend/data/uploads/
+frontend/node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+.DS_Store
+__pycache__/
+*.pyc
+node_modules
+# Codex-generated temporary/build artifacts
+.chart-data-*/
+.codex-build/
+.codex-finalizer/
+# Private research and project materials
+/example_project/
+/papers/
+/tutorials/
+/junks/
+/output/
+
+# Local application data
+/backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+token.json
+
+# Generated files
+.pytest_cache/
+*.tsbuildinfo
+*.log

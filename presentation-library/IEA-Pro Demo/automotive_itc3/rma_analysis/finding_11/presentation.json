@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_11.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "11-wafer_density.png",
+      "role": "chart",
+      "span": 12
+    }
+  ]
+}

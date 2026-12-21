@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "file": "finding_6.md",
+      "role": "narrative",
+      "span": 12
+    },
+    {
+      "file": "06-test-cell-comparison.plotly.json",
+      "role": "chart",
+      "span": 12
+    }
+  ]
+}

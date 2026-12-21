@@ -1,0 +1,108 @@
+{
+  "data": [
+    {
+      "type": "bar",
+      "name": "RMA count",
+      "x": [
+        "Week 38",
+        "Week 39",
+        "Week 40",
+        "Week 41"
+      ],
+      "y": [
+        8,
+        7,
+        8,
+        20
+      ],
+      "marker": {
+        "color": "#93c5fd"
+      },
+      "yaxis": "y",
+      "text": [
+        8,
+        7,
+        8,
+        20
+      ],
+      "textposition": "outside",
+      "hovertemplate": "%{x}: %{y} RMAs<extra></extra>"
+    },
+    {
+      "type": "scatter",
+      "mode": "lines+markers",
+      "name": "RMA rate",
+      "x": [
+        "Week 38",
+        "Week 39",
+        "Week 40",
+        "Week 41"
+      ],
+      "y": [
+        8.89,
+        8.75,
+        8.89,
+        8.7
+      ],
+      "marker": {
+        "color": "#dc2626",
+        "size": 9
+      },
+      "line": {
+        "color": "#dc2626",
+        "width": 3
+      },
+      "yaxis": "y2",
+      "hovertemplate": "%{x}: %{y:.2f} ppm<extra></extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 92,
+      "t": 100,
+      "b": 110
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "ITC3 RMA trend<br><sup>Rate stayed stable as shipment volume rose</sup>"
+    },
+    "xaxis": {
+      "title": "Week"
+    },
+    "yaxis": {
+      "title": "RMA count",
+      "rangemode": "tozero"
+    },
+    "yaxis2": {
+      "title": "RMA rate (ppm)",
+      "overlaying": "y",
+      "side": "right",
+      "range": [
+        8.4,
+        9.1
+      ],
+      "tickformat": ".2f"
+    },
+    "legend": {
+      "orientation": "h",
+      "x": 0.5,
+      "xanchor": "center",
+      "y": -0.18
+    },
+    "meta": {
+      "source_file": "10a-rma-trend-source.csv",
+      "source_table": "10a-rma-trend-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}

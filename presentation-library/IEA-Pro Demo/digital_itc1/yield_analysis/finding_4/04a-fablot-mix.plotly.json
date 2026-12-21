@@ -1,0 +1,107 @@
+{
+  "data": [
+    {
+      "type": "pie",
+      "name": "Week 40",
+      "labels": [
+        "Low-volume",
+        "Standard-volume"
+      ],
+      "values": [
+        8,
+        92
+      ],
+      "hole": 0.58,
+      "domain": {
+        "x": [
+          0,
+          0.46
+        ],
+        "y": [
+          0,
+          1
+        ]
+      },
+      "marker": {
+        "colors": [
+          "#f97316",
+          "#2563eb"
+        ]
+      },
+      "textinfo": "label+percent",
+      "hovertemplate": "%{label}: %{value}%<extra>Week 40</extra>"
+    },
+    {
+      "type": "pie",
+      "name": "Week 41",
+      "labels": [
+        "Low-volume",
+        "Standard-volume"
+      ],
+      "values": [
+        15,
+        85
+      ],
+      "hole": 0.58,
+      "domain": {
+        "x": [
+          0.54,
+          1
+        ],
+        "y": [
+          0,
+          1
+        ]
+      },
+      "marker": {
+        "colors": [
+          "#f97316",
+          "#2563eb"
+        ]
+      },
+      "textinfo": "label+percent",
+      "hovertemplate": "%{label}: %{value}%<extra>Week 41</extra>"
+    }
+  ],
+  "layout": {
+    "template": "plotly_white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "color": "#0f172a"
+    },
+    "paper_bgcolor": "#ffffff",
+    "plot_bgcolor": "#ffffff",
+    "margin": {
+      "l": 72,
+      "r": 40,
+      "t": 92,
+      "b": 72
+    },
+    "hoverlabel": {
+      "namelength": -1
+    },
+    "title": {
+      "text": "Fablot volume mix<br><sup>Low-volume share increased from 8% to 15%</sup>"
+    },
+    "annotations": [
+      {
+        "x": 0.21,
+        "y": 0.5,
+        "text": "Week 40<br><b>1.0M units</b>",
+        "showarrow": false
+      },
+      {
+        "x": 0.79,
+        "y": 0.5,
+        "text": "Week 41<br><b>1.0M units</b>",
+        "showarrow": false
+      }
+    ],
+    "showlegend": false,
+    "meta": {
+      "source_file": "04a-fablot-mix-source.csv",
+      "source_table": "04a-fablot-mix-source.csv",
+      "source_note": "Illustrative demo data derived from the scenarios and headline values in IEA-Pro.pptx."
+    }
+  }
+}
